@@ -1,0 +1,26 @@
+{
+  "name": "savant-forensics",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Whole-repository forensics with SubQ Savant + SubQ Snap: 4M context, no RAG, no chunking.",
+  "scripts": {
+    "start": "node src/index.ts",
+    "pack": "node src/index.ts --pack-only",
+    "demo:generate": "node src/demo.ts",
+    "demo:run": "node src/index.ts --repo demo/repo --logs demo/logs --commits 10 --out demo",
+    "test": "node --test test/smoke.test.ts",
+    "typecheck": "tsc --noEmit",
+    "stress:generate": "node src/stress.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "openai": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.0"
+  }
+}
